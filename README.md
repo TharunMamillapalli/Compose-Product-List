@@ -1,6 +1,6 @@
 # Compose Product List
 
-RoomDemo is a simple Android application built with **Kotlin** and **Jetpack Compose** that demonstrates how to use the **Room persistence library** with **MVVM architecture**.  
+This is a simple Android application built with **Kotlin** and **Jetpack Compose** that demonstrates how to use the **Room persistence library** with **MVVM architecture**.  
 The app allows users to:
 
 - Add new products with name and quantity
